@@ -12,6 +12,8 @@ En este proyecto se trabaja con la base de datos **Shakila**, con el objetivo de
 El proyecto comienza importando la base de datos **Shakila** en DBeaver. Para ello, se creó una nueva base de datos en **PostgreSQL** y se importó el archivo SQL proporcionado.
 
 Una vez importados los datos, se dedicó tiempo a explorar la base de datos antes de empezar con las consultas. Se revisaron las tablas disponibles, sus columnas y los tipos de datos. Además, se utilizó la opción **View Diagram** sobre el esquema *public* para visualizar gráficamente las relaciones entre las tablas, lo que ayudó a entender cómo se conectan entre sí y qué claves se utilizan.
+Por ejemplo, se observó que la tabla film contiene la información principal de las películas, mientras que otras tablas como actor, category o inventory se relacionan con ella a través de tablas intermedias. También se analizó cómo los clientes y los alquileres están conectados mediante las tablas customer, rental y payment, lo que resulta clave para muchas de las consultas propuestas.
+Esta fase de exploración fue importante para decidir qué tablas utilizar en cada consulta y qué tipo de JOIN aplicar en cada caso, asegurando que los resultados obtenidos fueran coherentes con lo que se pedía en el enunciado.
 Esta exploración previa fue importante para saber qué tablas utilizar en cada consulta y cómo relacionarlas correctamente.
 
 ---
@@ -44,8 +46,8 @@ El proyecto ayuda a reforzar conceptos clave como el uso de filtros, agregacione
 
 ## 📁 Estructura del repositorio
 
-* `README.md` → Explicación del proyecto y del proceso seguido.
-* `entrega.sql` → Archivo con todas las consultas SQL resueltas y comentadas.
+* README.md → Explicación del proyecto y del proceso seguido.
+* entrega.sql → Archivo con todas las consultas SQL resueltas y comentadas.
 * Esquema de la base de datos → Diagrama de la BBDD Shakila.
 
 ---
